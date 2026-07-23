@@ -1,0 +1,151 @@
+
+html, body {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+.nav{
+  display: flex;
+  justify-content: space-between;
+  height:50px;
+  background-color: #fff;
+  padding:10px;
+  z-index:1000;
+  top: 0;
+  position: sticky; 
+  width:100%;
+}
+.content{
+  display: flex;
+  gap:20px
+}
+
+a{
+  text-decoration: none;
+  color: black;
+  letter-spacing: 5px;
+  font-size: 20px;
+  transition: color 0.3s ease;
+  
+}
+.home a:hover{
+  background-color:rgb(177, 171, 171);
+  transform: scale(1.2);
+}
+a:hover {
+  background-color:rgb(177, 171, 171);
+  transform: scale(1.2);
+
+}
+.container{
+  position: relative;
+}
+.container h1{
+  position: absolute;
+  bottom: 30px;
+  margin-left: 10px;
+  color: rgba(71, 72, 73, 0.733);
+}
+.about {
+  display: flex;                        
+  align-items: center;    
+  padding: 20px;
+  align-items: flex-start; 
+}
+.img{
+  padding: 50px;
+  margin-left: 50px;
+}
+
+.about .img img {
+  width: 500px;    
+  height: auto;
+  border-radius: 10px;
+}
+.text{
+  padding: 40px;
+  margin-top: 0;
+}
+.text h1{
+
+  text-align: center;
+}
+.text h5{
+  text-align: center;
+}
+.text p{
+  font-size:17px;
+}
+.menu {
+  display: flex;             
+  align-items: flex-start;    
+  padding: 100px; 
+  gap: 30px;              
+}
+.img-food img{
+  border-radius: 10px;
+  height: auto;
+}
+
+.menu-text h2{
+  text-align: center;
+}
+
+.menu-text p{
+  color: rgb(127, 129, 131);
+}
+
+    .contact-section {
+      padding: 60px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .contact-section h1 {
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .contact-section p {
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .contact-section b {
+      color: #4a4a4a;
+    }
+
+    form {
+      margin-top: 30px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px 5px;
+      margin: 15px 0;
+      border: none;
+      border-bottom: 2px solid #ccc;
+      font-size: 16px;
+      font-weight: bold;
+      background: transparent;
+    }
+
+    input:focus {
+      border-bottom: 2px solid #555;
+      outline: none;
+    }
+
+    button {
+      background-color: #ddd;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+      border-radius: 3px;
+      padding: 10px;
+    }
+
+    button:hover {
+      background-color: #bbb;
+    }
